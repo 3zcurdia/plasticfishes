@@ -11,7 +11,7 @@ module PlasticFishes
     plugin :render
     plugin :caching
     plugin :public
-    plugin :json, serializer: proc { RapidJSON.encode(_1) }
+    plugin :json, serializer: proc { RapidJSON.encode(it) }
 
     def fishes
       @fishes ||= Fishes.new

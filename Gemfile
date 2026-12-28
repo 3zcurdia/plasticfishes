@@ -13,3 +13,9 @@ gem "tilt"
 group :development do
   gem "rubocop"
 end
+
+group :test do
+  gem "minitest"
+  gem "rack-test"
+  gem "rake"
+end

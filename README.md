@@ -12,3 +12,10 @@ To contribute Just follow the next steps:
 * Start a feature/bugfix branch
 * Commit and push until you are happy with your contribution
 * It is desired to add some tests for it.
+
+## Running the tests
+
+```sh
+bundle install
+bundle exec rake test
+```

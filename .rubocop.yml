@@ -1,6 +1,7 @@
 AllCops:
   NewCops: enable
   TargetRubyVersion: 4.1
+  SuggestExtensions: false
 
 Style/StringLiterals:
   Enabled: true
