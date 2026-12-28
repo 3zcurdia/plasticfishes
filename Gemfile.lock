@@ -63,11 +63,11 @@ GEM
     localhost (1.8.0)
       bake
     openssl (4.1.0)
-    parallel (2.3.0)
+    parallel (2.3.1)
     parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
-    prism (2.1.0)
+    prism (2.3.0)
     protocol-hpack (1.7.0)
     protocol-http (0.72.1)
     protocol-http1 (0.43.1)
@@ -87,7 +87,7 @@ GEM
       rack (>= 0.4)
     rainbow (3.1.1)
     rapidjson (0.4.0)
-    regexp_parser (2.13.4)
+    regexp_parser (2.14.0)
     roda (3.111.0)
       rack
     rubocop (1.93.0)
@@ -127,7 +127,7 @@ DEPENDENCIES
   tilt
 
 RUBY VERSION
-   ruby 3.4.1p0
+  ruby 4.1.0
 
 BUNDLED WITH
-   2.6.2
+  4.1.4

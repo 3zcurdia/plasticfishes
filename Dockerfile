@@ -1,11 +1,11 @@
 # Phase 1: Build phase
-FROM ruby:3.3.0 AS builder
+FROM ruby:4.1.0 AS builder
 WORKDIR /app
 COPY Gemfile Gemfile.lock ./
 RUN bundle install --jobs 4 --retry 3
 
 # Phase 2: Execution phase
-FROM ruby:3.3.0
+FROM ruby:4.1.0
 WORKDIR /app
 COPY --from=builder /app .
 ARG PORT
